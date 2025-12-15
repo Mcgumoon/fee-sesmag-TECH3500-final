@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-lavender-soft text-fee-ink;
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at top left, #ffeaf7 0, transparent 60%),
+              radial-gradient(circle at bottom right, #dcc7ff 0, transparent 55%);
+}

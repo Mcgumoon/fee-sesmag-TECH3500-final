@@ -1,0 +1,31 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+
+# Logs
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables (SECRETS)
+**/.env
+**/.env.*
+!**/.env.example
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Firebase local artifacts
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# If you use Firebase Functions (optional)
+functions/.runtimeconfig.json
